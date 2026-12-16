@@ -1,7 +1,7 @@
 // Build-time access to data/mammoth.db (read-only, Node's built-in SQLite).
 import { DatabaseSync } from "node:sqlite";
 
-const db = new DatabaseSync("data/mammoth.db", { readOnly: true });
+const db = new DatabaseSync("../data/mammoth.db", { readOnly: true });
 const all = <T>(sql: string, ...args: string[]) => db.prepare(sql).all(...args) as T[];
 
 export type Inference = {
@@ -37,6 +37,11 @@ type Reference = { citekey: string; status: string; notes: string | null };
 export const behaviours = () => withSlugs(all<Behaviour>("SELECT * FROM behaviour ORDER BY name"), (r) => r.name);
 export const techniques = () => withSlugs(all<Technique>("SELECT * FROM technique ORDER BY name"), (r) => r.name);
 export const references = () => withSlugs(all<Reference>("SELECT * FROM reference ORDER BY citekey COLLATE NOCASE"), (r) => r.citekey);
+
+// Group names, alphabetical.
+const names = (table: string) => all<{ name: string }>(`SELECT name FROM ${table} ORDER BY name COLLATE NOCASE`).map((r) => r.name);
+export const categories = () => names("category");
+export const evidenceGroups = () => names("evidence");
 
 export function behaviour(s: string) {
   const b = find(behaviours(), s);
