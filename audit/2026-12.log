@@ -115,3 +115,6 @@ repo is now public/ describe in detail how you propose to organise the build pro
 ===== 2026-12-16 09:26:22 +0000 =====
 i dont want to put the data in git because there needs t obe a single source of truth for the database - which is my local version, and for the bibliography which is zotero.
 
+===== 2026-12-16 09:26:38 +0000 =====
+stop
+
