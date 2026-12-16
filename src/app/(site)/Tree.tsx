@@ -13,7 +13,7 @@ export default function Tree({ groups }: { groups: Group[] }) {
   return (
     <ul className={css({ listStyleType: "none", paddingLeft: 0 })}>
       {groups.map((g) => (
-        <li key={g.key}>
+        <li key={g.key} className={css({ breakInside: "auto" })}>
           <h2 className={capital}>{g.label} ({g.items.length})</h2>
           <ul className={css({ "& > li": capitalStyle })}>
             {g.items.map((i) => <li key={i.key}><Link href={i.href}>{i.label}</Link></li>)}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { css } from "@/styled-system/css";
 import logo from "../../mammoth.svg";
 import Wordmark from "../Wordmark";
 
@@ -9,7 +10,7 @@ export default function Home() {
       <h1>
         <Wordmark />
       </h1>
-      <ul>
+      <ul className={css({ columnSpan: "all" })}>
         <li><Link href="/behaviour">Behaviour</Link></li>
         <li><Link href="/evidence-type">Evidence Type</Link></li>
         <li><Link href="/specimens">Specimens</Link></li>

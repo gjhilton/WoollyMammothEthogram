@@ -11,7 +11,7 @@ export default function Logo() {
   return (
     <Link href="/home" className={css({ display: "flex", alignItems: "center", gap: "0.75rem", color: "black", textDecoration: "none" })}>
       <Wordmark />
-      <img src={logo.src} alt="" height={100} className={css({ height: "100px", width: "auto" })} />
+      <img src={logo.src} alt="" height={100} className={css({ height: "100px", width: "auto", _phone: { height: "70px" } })} />
     </Link>
   );
 }
