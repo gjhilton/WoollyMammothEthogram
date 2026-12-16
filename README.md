@@ -24,6 +24,10 @@ Run these from `src/`:
 
 `pnpm release` (`src/release.sh`) builds the site on this machine. It uploads the result as `site.tgz` on the `site` GitHub release, then starts the Pages workflow (`.github/workflows/pages.yml`), which deploys that file. The database, the .bib file and the built site never go into git. Anyone with the URL can read the published pages; every page is marked `noindex`. Needs `gh`, logged in.
 
+The published build leaves out all notes fields (`PUBLISH=1`). Local builds show them.
+
+A git hook (`.githooks/pre-push`) runs `pnpm release` in the background on every push to `main`, logging to `.git/release.log`. It skips the release if there are uncommitted changes. After a fresh clone, enable it with `git config core.hooksPath .githooks`.
+
 ## Layout
 
 - `artwork/`: logo artwork
