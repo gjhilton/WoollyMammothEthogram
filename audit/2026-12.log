@@ -40,3 +40,6 @@ A robots.txt should assert that the site must not be crawed or indexed.
 At all times emphasise simplicity and clarity. Keep the codebase as small and simple as possible
 </pasted_content id="bbfb">
 
+===== 2026-12-16 06:26:36 +0000 =====
+both evidence and behaviour will be a tree - i will need to modify the datbase schema in due course. for now just a simple flat unpaginated list of link will be adequate for MVP
+
