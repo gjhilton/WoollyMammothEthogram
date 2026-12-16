@@ -85,3 +85,6 @@ make the listing pages into two level trees
 ===== 2026-12-16 07:06:52 +0000 =====
 references page should use atandard harvard layour for a bibliography. the author name and date shiuld be the clickable link to the detail view. the DOI or URL (if presnet) should resolve, adn should have an offsite emoji as a CSS:after pseudoclass
 
+===== 2026-12-16 07:10:57 +0000 =====
+rename Evidence to Evidence Type andd a new Specimen master detail view
+
