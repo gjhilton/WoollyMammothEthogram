@@ -70,3 +70,6 @@ i will commit files as and when. please also make this local website aailable on
 ===== 2026-12-16 06:53:09 +0000 =====
 yes
 
+===== 2026-12-16 06:59:02 +0000 =====
+the root folder is a mess. put ALL of the web app in a subfolder. top level shuld be artwork, audit, data, README, src
+
