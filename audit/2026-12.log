@@ -1,0 +1,3 @@
+===== 2026-12-16 06:20 +0000 (written by hand: sent before the hook existed; time to the minute) =====
+this is of critical importance: all my prompts to you without exception MUST be copied verbatim to a log file in the /audit folder (including this one). datestamp each prompt. name the log files with the month and year and rotate them monthly (retaining the full audit trail). confim your understand. the log files should be committed to git
+
