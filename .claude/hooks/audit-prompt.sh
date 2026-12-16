@@ -13,6 +13,10 @@ mkdir -p "$AUDIT_DIR" || { echo "audit: cannot create $AUDIT_DIR" >&2; exit 1; }
 
 PROMPT="$(jq -r '.prompt // empty')" || { echo "audit: could not parse hook input" >&2; exit 1; }
 
+# Only the user's own prompts: skip background-task notifications from the harness.
+TRIMMED="${PROMPT#"${PROMPT%%[![:space:]]*}"}"
+case "$TRIMMED" in '<task-notification>'*) exit 0 ;; esac
+
 {
   printf '===== %s =====\n' "$STAMP"
   printf '%s\n\n' "$PROMPT"

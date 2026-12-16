@@ -46,15 +46,6 @@ both evidence and behaviour will be a tree - i will need to modify the datbase s
 ===== 2026-12-16 06:27:12 +0000 =====
 you have been instructed always to record all my prompts in the promtp log you MUSY do this. it is CRITICAL
 
-===== 2026-12-16 06:28:06 +0000 =====
-<task-notification>
-<task-id>btyb96cfx</task-id>
-<tool-use-id>toolu_01WEtP6M68vv9ygAfiCm55px</tool-use-id>
-<output-file>/private/tmp/claude-501/-Users-gjh-GitHub-WoollyMammothEthogram/7b3c688f-8bb7-4572-9a34-06379a4e6c6f/tasks/btyb96cfx.output</output-file>
-<status>completed</status>
-<summary>Background command "Create package.json and install dependencies" completed (exit code 0)</summary>
-</task-notification>
-
 ===== 2026-12-16 06:28:13 +0000 =====
 you have been instructed always to record all my prompts in the promtp log you MUSY do this. it is CRITICAL
 
