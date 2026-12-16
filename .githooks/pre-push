@@ -1,0 +1,15 @@
+#!/bin/sh
+# On a push to main, publish the site (src/release.sh) in the background, so the push isn't held up.
+# Skipped if there are uncommitted changes, since the release builds from the files on disk.
+# Output goes to .git/release.log. Enabled with: git config core.hooksPath .githooks
+
+grep -q ' refs/heads/main ' || exit 0   # stdin: one line per ref pushed
+
+if [ -n "$(git status --porcelain)" ]; then
+  echo "pre-push: uncommitted changes, so the site was not released. Commit them, or run pnpm release in src/." >&2
+  exit 0
+fi
+
+log="$(git rev-parse --absolute-git-dir)/release.log"
+(cd src && nohup pnpm release >"$log" 2>&1 &)
+echo "pre-push: releasing the site in the background; log in .git/release.log" >&2
