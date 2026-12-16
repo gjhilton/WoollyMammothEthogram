@@ -1,3 +1,42 @@
 ===== 2026-12-16 06:20 +0000 (written by hand: sent before the hook existed; time to the minute) =====
 this is of critical importance: all my prompts to you without exception MUST be copied verbatim to a log file in the /audit folder (including this one). datestamp each prompt. name the log files with the month and year and rotate them monthly (retaining the full audit trail). confim your understand. the log files should be committed to git
 
+===== 2026-12-16 06:24:32 +0000 =====
+
+
+<pasted_content id="bbfb">
+# WoollyMammothEthogram
+
+This project is a quick and dirty website to allow browsing of my ethogram dataset. It is for my own use only.
+
+The database contains lookup keys to a bibliography of references exported from zotero.
+
+## Site map
+
+/ COMING SOON (just logo)
+/home.html (logo + navigation)
+├── /behaviour
+│   ├── /behaviour/:id
+│   └── ...
+├── /evidence
+│   ├── /evidence/:id
+│   └── ...
+├── /references
+│   ├── /references/:id
+│   └── ...
+└── /about
+
+## Technology
+
+- Next.js rendering to static pages to be served fro mGithub Pages
+- Panda.css
+
+## Design
+
+I will address the design myself in a separate later pass. For now do the most minimal possible thing - black and white with blue underlined links. At this stage we willl not support dark mode or mobile devices.
+
+A robots.txt should assert that the site must not be crawed or indexed.
+
+At all times emphasise simplicity and clarity. Keep the codebase as small and simple as possible
+</pasted_content id="bbfb">
+
