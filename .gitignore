@@ -48,3 +48,4 @@ next-env.d.ts
 .swc
 data/mammoth.db
 data/WRE-mammoth.bib
+data/schema.sql
