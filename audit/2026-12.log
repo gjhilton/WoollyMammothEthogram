@@ -121,3 +121,6 @@ stop
 ===== 2026-12-16 09:26:48 +0000 =====
 i dont want the build products in git either
 
+===== 2026-12-16 09:27:32 +0000 =====
+can github action pull in the data from somewhere
+
