@@ -2,7 +2,10 @@
 import { DatabaseSync } from "node:sqlite";
 
 const db = new DatabaseSync("../data/mammoth.db", { readOnly: true });
-const all = <T>(sql: string, ...args: string[]) => db.prepare(sql).all(...args) as T[];
+// The published build (PUBLISH=1, set by release.sh) leaves out every notes field; local builds show them.
+const publishing = process.env.PUBLISH === "1";
+const all = <T>(sql: string, ...args: string[]) =>
+  db.prepare(sql).all(...args).map((r) => (publishing && "notes" in r ? { ...r, notes: null } : r)) as T[];
 
 export type Inference = {
   id: number; behaviour: string; citekey: string | null; page: string | null;
