@@ -136,3 +136,6 @@ no leave the pages as they are for now - but do implement the workflow
 ===== 2026-12-16 09:31:28 +0000 =====
 fwiw it isnt the quotes athat are the issue its actually images of palaeolithic art which we dont have any of yet but will shortly
 
+===== 2026-12-16 09:32:06 +0000 =====
+run pnpm release
+
