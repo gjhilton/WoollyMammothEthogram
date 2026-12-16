@@ -5,12 +5,13 @@ import { css } from "@/styled-system/css";
 
 const sections = [
   ["/behaviour", "Behaviour"],
-  ["/evidence", "Evidence"],
+  ["/evidence-type", "Evidence Type"],
+  ["/specimens", "Specimens"],
   ["/references", "References"],
   ["/about", "About"],
 ];
 
-// The four sections; the current one is bold black (still a link back to its list).
+// The sections; the current one is bold black (still a link back to its list).
 export default function Nav() {
   const path = usePathname();
   return (

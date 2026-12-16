@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Tree from "../Tree";
 import { behaviours, categories } from "@/lib/db";
 
 export default function Behaviours() {
@@ -6,18 +6,10 @@ export default function Behaviours() {
   return (
     <>
       <h1>Behaviour</h1>
-      <ul>
-        {categories().map((c) => (
-          <li key={c}>
-            {c}
-            <ul>
-              {all.filter((b) => b.category === c).map((b) => (
-                <li key={b.slug}><Link href={`/behaviour/${b.slug}`}>{b.name}</Link></li>
-              ))}
-            </ul>
-          </li>
-        ))}
-      </ul>
+      <Tree groups={categories().map((c) => ({
+        key: c, label: c,
+        items: all.filter((b) => b.category === c).map((b) => ({ key: b.slug, href: `/behaviour/${b.slug}`, label: b.name })),
+      }))} />
     </>
   );
 }

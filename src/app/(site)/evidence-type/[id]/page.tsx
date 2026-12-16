@@ -9,7 +9,7 @@ export default async function Technique({ params }: { params: Promise<{ id: stri
   return (
     <>
       <h1>{t.name}</h1>
-      <p>Evidence: {t.evidence}</p>
+      <p>Evidence type: {t.evidence}</p>
       {t.description && <p>{t.description}</p>}
       <h2>Inferences ({t.inferences.length})</h2>
       {t.inferences.map((i) => <Inference key={i.id} i={i} on="evidence" />)}
