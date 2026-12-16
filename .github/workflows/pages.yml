@@ -1,0 +1,34 @@
+# Deploys the site to GitHub Pages. The site is built locally (the data never leaves
+# the Mac), uploaded as site.tgz on the "site" release by `pnpm release`, which then
+# starts this workflow. Nothing built is committed to git.
+name: Pages
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download the built site
+        run: |
+          gh release download site --repo "$GITHUB_REPOSITORY" --pattern site.tgz
+          mkdir site && tar -xzf site.tgz -C site
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

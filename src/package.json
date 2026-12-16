@@ -5,7 +5,7 @@
     "prepare": "panda codegen",
     "dev": "next dev",
     "build": "next build",
-    "deploy": "next build && gh-pages -d out --nojekyll",
+    "release": "sh release.sh",
     "preview": "BASE_PATH= next build && serve out -l 4789"
   },
   "dependencies": {
@@ -19,7 +19,6 @@
     "@pandacss/dev": "^2.7.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
-    "gh-pages": "^6.3.0",
     "serve": "^14.2.8",
     "typescript": "^7.0.2"
   }
