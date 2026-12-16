@@ -8,7 +8,11 @@ export const metadata: Metadata = {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    // The script applies the theme chosen in the footer before the page is drawn, so it doesn't flash.
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: "try { if (localStorage.theme) document.documentElement.dataset.theme = localStorage.theme } catch {}" }} />
+      </head>
       <body>{children}</body>
     </html>
   );

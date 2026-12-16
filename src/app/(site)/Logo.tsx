@@ -9,7 +9,7 @@ import logo from "../mammoths.svg";
 export default function Logo() {
   if (usePathname() === "/home") return null;
   return (
-    <Link href="/home" className={css({ display: "flex", alignItems: "center", gap: "0.75rem", color: "black", textDecoration: "none" })}>
+    <Link href="/home" className={css({ display: "flex", alignItems: "center", gap: "0.75rem", color: "inherit", textDecoration: "none" })}>
       <Wordmark />
       <img src={logo.src} alt="" height={100} className={css({ height: "100px", width: "auto", _phone: { height: "70px" } })} />
     </Link>

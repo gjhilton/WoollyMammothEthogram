@@ -37,7 +37,7 @@ export default function Nav() {
       >
         {sections.map(([href, label]) =>
           path === href || path.startsWith(href + "/") ? (
-            <Link key={href} href={href} onClick={() => setOpen(false)} aria-current="page" className={css({ color: "black", fontWeight: "bold", textDecoration: "none" })}>
+            <Link key={href} href={href} onClick={() => setOpen(false)} aria-current="page" className={css({ color: "inherit", fontWeight: "bold", textDecoration: "none" })}>
               {label}
             </Link>
           ) : (
