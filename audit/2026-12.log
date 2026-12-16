@@ -73,3 +73,6 @@ yes
 ===== 2026-12-16 06:59:02 +0000 =====
 the root folder is a mess. put ALL of the web app in a subfolder. top level shuld be artwork, audit, data, README, src
 
+===== 2026-12-16 07:01:23 +0000 =====
+remove all links to home page
+
