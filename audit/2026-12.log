@@ -82,3 +82,6 @@ add a shared top nav bar t oevery page with the four sections on the left - curr
 ===== 2026-12-16 07:03:53 +0000 =====
 make the listing pages into two level trees
 
+===== 2026-12-16 07:06:52 +0000 =====
+references page should use atandard harvard layour for a bibliography. the author name and date shiuld be the clickable link to the detail view. the DOI or URL (if presnet) should resolve, adn should have an offsite emoji as a CSS:after pseudoclass
+
