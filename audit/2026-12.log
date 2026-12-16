@@ -91,3 +91,6 @@ rename Evidence to Evidence Type andd a new Specimen master detail view
 ===== 2026-12-16 07:22:44 +0000 =====
 rename the url to /evidence-type too. also the top level lists shiuldnt be indented, shiuldnt be bulleted and shiuld be consistently a bold subtitle size (retain the italicisation of taxon names)
 
+===== 2026-12-16 07:45:57 +0000 =====
+Also these sho9ule consitently begin with a capital (use ss)
+
