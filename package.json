@@ -1,0 +1,23 @@
+{
+  "name": "woolly-mammoth-ethogram",
+  "private": true,
+  "scripts": {
+    "prepare": "panda codegen",
+    "dev": "next dev",
+    "build": "next build",
+    "deploy": "next build && gh-pages -d out --nojekyll"
+  },
+  "dependencies": {
+    "@retorquere/bibtex-parser": "^14.0.8",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@pandacss/dev": "^2.7.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "gh-pages": "^6.3.0",
+    "typescript": "^7.0.2"
+  }
+}
