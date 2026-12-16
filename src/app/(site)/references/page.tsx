@@ -9,7 +9,7 @@ export default function References() {
     .sort((a, b) => (a.bib?.sortKey ?? a.citekey.toLowerCase()).localeCompare(b.bib?.sortKey ?? b.citekey.toLowerCase()));
   return (
     <>
-      <h1>References</h1>
+      <h1>References ({refs.length})</h1>
       <ul className={css({ listStyleType: "none", paddingLeft: "2rem", textIndent: "-2rem" })}>
         {refs.map((r) => (
           <li key={r.slug} className={css({ marginBottom: "0.5rem" })}>
